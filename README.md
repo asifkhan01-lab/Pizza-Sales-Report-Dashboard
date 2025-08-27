@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="Screenshot (37)" src="https://github.com/user-attachments/assets/fc9fd091-ee9b-4474-b27a-68ce32613ad1" />🍕 Pizza Sales Report Dashboard
+🍕 Pizza Sales Report Dashboard
 
 This project presents an interactive Power BI Dashboard analyzing Pizza Sales Data from January 2015 to December 2015.
 The report highlights sales performance, customer ordering trends, and best/worst-selling pizzas with multiple KPIs and visual insights.
